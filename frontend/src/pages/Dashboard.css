@@ -1,0 +1,232 @@
+
+.dashboard {
+    min-height: 100vh;
+    padding: 30px;
+    background-color: #f4f6f9;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard-title {
+    margin-bottom: 25px;
+    color: #1f2937;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding: 18px 22px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-header h2 {
+    margin: 0;
+    color: #374151;
+    font-size: 20px;
+}
+
+.dashboard-header button {
+    padding: 9px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #dc2626;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.dashboard-header button:hover {
+    background-color: #b91c1c;
+}
+
+.dashboard-section {
+    margin-bottom: 20px;
+    padding: 22px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-section h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    color: #1f2937;
+    font-size: 19px;
+}
+
+.dashboard-section p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.dashboard-section select,
+.dashboard-section input,
+.dashboard-section textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 11px 12px;
+    margin-bottom: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #374151;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.dashboard-section select:focus,
+.dashboard-section input:focus,
+.dashboard-section textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.dashboard-section textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.dashboard-section button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.dashboard-section button:hover {
+    background-color: #1d4ed8;
+}
+
+.dashboard-section button:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.dashboard > hr {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 24px 0;
+}
+
+.dashboard-board-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    margin-top: 25px;
+}
+
+.dashboard-kanban {
+    flex: 1;
+    min-width: 0;
+}
+
+.dashboard-issue-details {
+    position: fixed;
+    top: 100px;
+    right: 10px;
+    width: 360px;
+    max-width: 90vw;
+    height: 80vh;
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: 24px;
+    background-color: #ffffff;
+    border-left: 1px solid #ddd;
+    border-radius: 10px 0 0 10px;
+    box-shadow: -5px 0 20px rgba(0, 0, 0, 0.12);
+    z-index: 1000;
+}
+
+.dashboard-create-issue {
+    margin: 25px 0;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+
+.issue-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.issue-details-header h2 {
+    margin: 0;
+    color: #1f2937;
+    font-size: 20px;
+}
+
+.issue-details-header button {
+    padding: 7px 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #e5e7eb;
+    color: #374151;
+    cursor: pointer;
+}
+
+.issue-details-header button:hover {
+    background-color: #d1d5db;
+}
+
+.dashboard-issue-details > h3 {
+    margin-top: 20px;
+    margin-bottom: 18px;
+    color: #1f2937;
+    font-size: 20px;
+}
+
+.dashboard-issue-details > p {
+    margin: 12px 0;
+    color: #4b5563;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.dashboard-issue-details > p strong {
+    color: #1f2937;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .dashboard {
+        padding: 15px;
+    }
+
+    .dashboard-title {
+        font-size: 23px;
+    }
+
+    .dashboard-board-layout {
+        flex-direction: column;
+    }
+
+    .dashboard-issue-details {
+        position: fixed;
+        top: 5vh;
+        right: 5%;
+        width: 90%;
+        max-width: 90%;
+        height: 90vh;
+        border-radius: 10px;
+    }
+}
+

@@ -1,0 +1,96 @@
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f3f4f6;
+}
+
+.login-form {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.login-form h1 {
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.login-form p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.login-form label {
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+.login-form input {
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.login-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.login-error {
+    color: red !important;
+    margin-bottom: 15px;
+}
+
+/* Success message */
+.login-success {
+    color: #16a34a !important;
+    background: #dcfce7;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Login/Register toggle */
+.auth-toggle {
+    color: #2563eb;
+    font-weight: 600;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.auth-toggle:hover {
+    text-decoration: underline;
+}
+
+/* Input focus */
+.login-form input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+/* Button hover */
+.login-form button:hover:not(:disabled) {
+    background: #1d4ed8;
+}

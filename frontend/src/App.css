@@ -1,0 +1,87 @@
+
+.app-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+}
+
+.app-header {
+    margin-bottom: 32px;
+}
+
+.app-header h1 {
+    margin: 0 0 10px;
+    color: #172033;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+}
+
+.app-subtitle {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.auth-card {
+    max-width: 650px;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+}
+
+.auth-card h2 {
+    margin: 0 0 20px;
+    color: #172033;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.auth-label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    color: #172033;
+    background: #ffffff;
+    outline: none;
+}
+
+.auth-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.auth-help {
+    margin-top: 10px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.app-main {
+    margin-top: 28px;
+}
+
+@media (max-width: 600px) {
+    .app-container {
+        padding: 28px 16px;
+    }
+
+    .app-header h1 {
+        font-size: 26px;
+    }
+
+    .auth-card {
+        padding: 18px;
+    }
+}

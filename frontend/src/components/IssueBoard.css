@@ -1,0 +1,126 @@
+
+.kanban-container {
+    width: 100%;
+    margin-top: 40px;
+}
+
+.kanban-container h2 {
+    margin-bottom: 12px;
+    color: #172033;
+    font-size: 24px;
+}
+
+.kanban-container > p {
+    margin-bottom: 20px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.kanban-board {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+
+.kanban-column {
+    min-height: 250px;
+    padding: 16px;
+    background-color: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.kanban-column h3 {
+    margin: 0 0 16px;
+    color: #1e293b;
+    font-size: 16px;
+}
+
+.kanban-column > p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.issue-card {
+    margin-bottom: 12px;
+    padding: 16px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+}
+
+.issue-card h4 {
+    margin: 0 0 10px;
+    color: #1e293b;
+    font-size: 15px;
+}
+
+.issue-card p {
+    margin: 7px 0;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Issue Card Action Buttons */
+
+.issue-card-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.issue-card-actions button {
+    flex: 1;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+/* Edit Button */
+
+.edit-issue-btn {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.edit-issue-btn:hover {
+    background-color: #bfdbfe;
+    transform: translateY(-1px);
+}
+
+/* Delete Button */
+
+.delete-issue-btn {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.delete-issue-btn:hover {
+    background-color: #fecaca;
+    transform: translateY(-1px);
+}
+
+/* Responsive Buttons */
+
+@media (max-width: 768px) {
+    .kanban-board {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 480px) {
+    .issue-card-actions {
+        gap: 8px;
+    }
+
+    .issue-card-actions button {
+        padding: 9px;
+    }
+}

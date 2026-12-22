@@ -1,0 +1,175 @@
+
+ .issue-assignment-card {
+    width: 100%;
+    max-width: 650px;
+    margin: 28px 0 0;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    font-family: Arial, sans-serif;
+}
+
+.issue-assignment-card h2 {
+    margin-bottom: 24px;
+    color: #1e293b;
+    font-size: 22px;
+}
+
+.assignment-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.assignment-field label {
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.assignment-select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background-color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.assignment-select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.assignment-button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.assignment-button:hover:not(:disabled) {
+    background-color: #1d4ed8;
+}
+
+.assignment-button:disabled {
+    background-color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.assignment-success {
+    margin-top: 16px;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: #dcfce7;
+    color: #166534;
+    font-size: 14px;
+}
+
+.assignment-error {
+    margin-top: 16px;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: #fee2e2;
+    color: #991b1b;
+    font-size: 14px;
+}
+
+.assignee-details {
+    margin-top: 24px;
+    padding: 16px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.assignee-details h3 {
+    margin-top: 0;
+    color: #1e293b;
+    font-size: 17px;
+}
+
+.assignee-details p {
+    margin: 8px 0;
+    color: #475569;
+    font-size: 14px;
+}
+.issue-details {
+    margin-top: 24px;
+    padding: 16px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.issue-details h3 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    color: #1e293b;
+    font-size: 17px;
+}
+
+.issue-details p {
+    margin: 10px 0;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.issue-details strong {
+    color: #1e293b;
+}
+/* Common badge styling */
+.status-badge,
+.priority-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Status badges */
+.status-todo {
+    background-color: #f1f5f9;
+    color: #475569;
+}
+
+.status-in_progress {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.status-done {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+/* Priority badges */
+.priority-low {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.priority-medium {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.priority-high {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+.status-in_review {
+    background-color: #ede9fe;
+    color: #6d28d9;
+}
