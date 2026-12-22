@@ -1,4 +1,5 @@
 const prisma = require("./config/prisma");
+const cors = require("cors");
 const express = require("express");
 const authRoutes = require("./routes/authRoutes");
 const authMiddleware = require("./middleware/authMiddleware");
