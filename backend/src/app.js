@@ -7,6 +7,16 @@ const workspaceRoutes = require("./routes/workspaceRoutes");
 const commentRoutes = require("./routes/commentRoutes");
 const activityRoutes = require("./routes/activityRoutes");
 const app = express();
+
+
+const allowedOrigins = [
+    "http://localhost:5173",
+    process.env.FRONTEND_URL
+].filter(Boolean);
+
+app.use(cors({
+    origin: allowedOrigins
+}));
 app.use(express.json());
 
 
